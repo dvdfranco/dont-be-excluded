@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Fox avatar">
+  <rect width="64" height="64" rx="14" fill="#272138"/>
+  <polygon points="18,25 24,10 30,24" fill="#f39242"/>
+  <polygon points="46,25 40,10 34,24" fill="#f39242"/>
+  <circle cx="32" cy="36" r="17" fill="#f39242"/>
+  <path d="M20 39c5 6 19 6 24 0" fill="#f7e7d1"/>
+  <circle cx="26" cy="33" r="2.3" fill="#1c1c1c"/>
+  <circle cx="38" cy="33" r="2.3" fill="#1c1c1c"/>
+  <ellipse cx="32" cy="37" rx="3.5" ry="2.4" fill="#1c1c1c"/>
+</svg>

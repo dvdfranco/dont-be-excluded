@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Rabbit avatar">
+  <rect width="64" height="64" rx="14" fill="#1d3242"/>
+  <ellipse cx="24" cy="17" rx="6" ry="14" fill="#f0f0f0"/>
+  <ellipse cx="40" cy="17" rx="6" ry="14" fill="#f0f0f0"/>
+  <ellipse cx="24" cy="17" rx="3" ry="10" fill="#f7b7c8"/>
+  <ellipse cx="40" cy="17" rx="3" ry="10" fill="#f7b7c8"/>
+  <circle cx="32" cy="36" r="17" fill="#f0f0f0"/>
+  <circle cx="26" cy="35" r="2.3" fill="#1c1c1c"/>
+  <circle cx="38" cy="35" r="2.3" fill="#1c1c1c"/>
+  <ellipse cx="32" cy="40" rx="3" ry="2.2" fill="#f28ea9"/>
+  <path d="M28 45c1.5 1.5 6.5 1.5 8 0" stroke="#1c1c1c" stroke-width="2" stroke-linecap="round" fill="none"/>
+</svg>
